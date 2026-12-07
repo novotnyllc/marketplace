@@ -30,10 +30,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "14a2cdfa0ffaa77016c8509e1528e1c1ddf31853"
+        "sha": "b062fd6fa6249b0e5d64d92b5560bd56f0a8a91e"
       },
       "description": "Standalone tools and skills for browser automation, CLI and frontend design, native app profiling, 1Password, and skill auditing.",
-      "version": "0.22.8",
+      "version": "0.22.9",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
