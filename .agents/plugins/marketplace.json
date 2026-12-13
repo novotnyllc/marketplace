@@ -65,7 +65,7 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/roundhouse.git",
         "path": "plugins/roundhouse",
-        "sha": "e154c80e333365bce81abe04f382e388a96fe748"
+        "sha": "8fd2c72c9263de9e09f68568b7b2bca9e5156ad0"
       },
       "policy": {
         "installation": "AVAILABLE",
