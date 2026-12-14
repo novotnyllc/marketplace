@@ -24,7 +24,7 @@
       "name": "railyard",
       "repository": "novotnyllc/railyard",
       "path": "plugins/railyard",
-      "version": "0.20.2"
+      "version": "0.20.3"
     },
     {
       "name": "roundhouse",
