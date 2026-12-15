@@ -65,10 +65,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "15daf6bf579f0c3bba3e857309dd40ad47ea7b84"
+        "sha": "e092ef6260f9f108fd1e8b3d859d42bbc21936c2"
       },
       "description": "Delivery workflows for reviewing changes, following repository merge policy, verifying releases, and coordinating remote work.",
-      "version": "0.22.2",
+      "version": "0.23.0",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
