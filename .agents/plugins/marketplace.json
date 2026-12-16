@@ -37,7 +37,7 @@
         "source": "url",
         "url": "https://github.com/novotnyllc/tart-xcode-runner.git",
         "ref": "main",
-        "sha": "a8e08d91bb1e8fbf39ed4ff731779847e004d02b"
+        "sha": "db27490e3da4dde018acb55fe47f420a4c772423"
       },
       "policy": {
         "installation": "AVAILABLE",

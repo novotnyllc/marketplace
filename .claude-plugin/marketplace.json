@@ -47,10 +47,10 @@
       "source": {
         "source": "github",
         "repo": "novotnyllc/tart-xcode-runner",
-        "sha": "a8e08d91bb1e8fbf39ed4ff731779847e004d02b"
+        "sha": "db27490e3da4dde018acb55fe47f420a4c772423"
       },
       "description": "Run isolated Xcode builds and XCUITests in reusable, resettable Tart macOS VMs.",
-      "version": "0.4.14",
+      "version": "0.4.15",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
