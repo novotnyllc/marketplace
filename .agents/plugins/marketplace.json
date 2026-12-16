@@ -51,7 +51,7 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "fa1d548072a1ac60ccdc322a8b24850fc6913f09"
+        "sha": "2bda284c76012f448d8d816792862d6e160303b5"
       },
       "policy": {
         "installation": "AVAILABLE",
