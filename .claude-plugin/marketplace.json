@@ -30,10 +30,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "2877a8239e61ed5bf0dbe18041938c707c2d7ff8"
+        "sha": "41fc8b70572cd74ace9c1c475276ef590c4c4bf5"
       },
       "description": "Standalone tools and skills for browser automation, CLI and frontend design, native app profiling, 1Password, and skill auditing.",
-      "version": "0.23.2",
+      "version": "0.24.0",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
@@ -65,10 +65,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "0551ae990ade4b3671ac244b0c302fe4d3259468"
+        "sha": "7696997683af1ed1575b90542f310c20c0fca208"
       },
       "description": "Delivery workflows for reviewing changes, following repository merge policy, verifying releases, and coordinating remote work.",
-      "version": "0.39.1",
+      "version": "0.39.2",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
