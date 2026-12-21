@@ -23,7 +23,7 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "e834e96e785acb7493acc2cff88839c20ab34721"
+        "sha": "6cd3b61e30610699d1db2fdb891f0e2c4a7ea0a4"
       },
       "policy": {
         "installation": "AVAILABLE",
