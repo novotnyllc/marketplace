@@ -30,10 +30,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "8b9759d522583800be11ee9621f2b3c79a651a8c"
+        "sha": "0d0055582a43ebfe38c59d36ad64d73f5bc23f51"
       },
       "description": "Use individual skills for browser automation, CLI and frontend design, profiling, 1Password, skill audits, Fusion CAD, UniFi, chezmoi and OneDrive repair.",
-      "version": "0.24.4",
+      "version": "0.24.5",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
