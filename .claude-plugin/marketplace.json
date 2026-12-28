@@ -65,10 +65,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "d33407dafd7cf218036d79af678179916f402e6e"
+        "sha": "aa813f8cb761da78052b62e917d49560a552f9e2"
       },
       "description": "Give one agent responsibility for review, repairs and delivery checks. Direct an AI product manager across milestones or get model recommendations before starting work.",
-      "version": "0.49.1",
+      "version": "0.49.2",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
