@@ -1,64 +1,72 @@
 # Claire Novotny LLC Plugins
 
-Shared plugin marketplace for Claire Novotny LLC plugins, published for both
-Codex and Claude Code.
+Choose a plugin for Codex or Claude Code. If your agent already handles the task, skip the extra install.
 
-**Visit the [public site](https://novotnyllc.github.io/railyard/) or [read the user guide](https://novotnyllc.github.io/railyard/start/install/).**
+[Railyard and Roundhouse](https://railyard.express/) · [Installation guide](https://railyard.express/start/install/)
+
+## Included Plugins
+
+| Plugin and source | When to use it |
+| --- | --- |
+| [`railyard`](https://github.com/novotnyllc/railyard) | Give a change one owner for review, repairs and verification. Direct an AI product manager across milestones with [Manage](https://railyard.express/skills/manage/). Ask [Recommend](https://github.com/novotnyllc/railyard/tree/main/plugins/railyard/skills/recommend) for model and effort advice before starting. |
+| [`roundhouse`](https://github.com/novotnyllc/roundhouse) | Check whether one computer can run a job. Compare installations, diagnose SSH access, or keep a fleet in sync. |
+| [`agent-utilities`](https://github.com/novotnyllc/agent-utilities) | Use a single skill to audit installed skills, drive a browser, design a CLI, profile an app, compare chezmoi state, manage UniFi or diagnose OneDrive. |
+| [`dotnet-artisan`](https://github.com/novotnyllc/dotnet-artisan) | Work with C#, ASP.NET, MAUI, Blazor and cloud-native .NET apps. |
+| [`tart-xcode-runner`](https://github.com/novotnyllc/tart-xcode-runner) | Run isolated Xcode builds and XCUITests in reusable Tart macOS VMs. |
+
+Each plugin installs independently. Start with Railyard on one machine. Add Roundhouse if you need machine readiness or remote work. You choose whether an agent may edit, publish, or run work on another computer.
+
+Choose your client below. Add the marketplace once, then install only the plugin you want. To try another plugin, replace `railyard` with its name from the table.
 
 ## Install (Codex)
 
-Add the marketplace once:
-
 ```bash
 codex plugin marketplace add novotnyllc/marketplace
-```
-
-Then install the plugins you want:
-
-```bash
-codex plugin add dotnet-artisan --marketplace novotnyllc
-codex plugin add agent-utilities --marketplace novotnyllc
-codex plugin add tart-xcode-runner --marketplace novotnyllc
-codex plugin add railyard --marketplace novotnyllc
-codex plugin add roundhouse --marketplace novotnyllc
+codex plugin add railyard@novotnyllc
+codex plugin list --json
 ```
 
 ## Install (Claude Code)
 
-Add the marketplace once:
-
 ```bash
 claude plugin marketplace add novotnyllc/marketplace
-```
-
-Then install the plugins you want:
-
-```bash
-claude plugin install dotnet-artisan@novotnyllc
-claude plugin install agent-utilities@novotnyllc
-claude plugin install tart-xcode-runner@novotnyllc
 claude plugin install railyard@novotnyllc
-claude plugin install roundhouse@novotnyllc
+claude plugin list
 ```
 
-## Included Plugins
+## Try a Safe Read-Only Check
 
-- `dotnet-artisan` from `novotnyllc/dotnet-artisan`
-- `agent-utilities` from `novotnyllc/agent-utilities` provides standalone tools and skills for browser automation, CLI and frontend design, native app profiling, 1Password, and skill auditing.
-- `tart-xcode-runner` from `novotnyllc/tart-xcode-runner` - isolated Xcode builds and XCUITests in reusable Tart macOS VMs
-- `railyard` from `novotnyllc/railyard` provides delivery workflows for reviewing changes, following repository merge policy, verifying releases, and coordinating remote work.
-- `roundhouse` from `novotnyllc/roundhouse` - machine and infrastructure administration: fleet readiness, inventory, parity, packages, dotfiles, auth, SSH transport, privileged installs, and UniFi
+Check that the plugin is installed and enabled in the list. Open a fresh chat in your repository. Use the client’s permission settings to enforce read-only access.
+
+With **Railyard** (use `/railyard:orchestrate` in Claude Code)
+
+```text
+$railyard:orchestrate Find this repository’s pull request checks.
+Show the workflows and local commands. Flag anything that needs a service
+or another machine. Read only. Do not edit files or run the checks.
+```
+
+Compare the answer with your workflow files. [Try this on a public checkout](https://railyard.express/start/). A list of checks gives you commands to run, without claiming a pass.
+
+With **Roundhouse** (read the [Roundhouse guide](https://railyard.express/roundhouse/))
+
+```text
+Use Roundhouse to list the agent plugins on this machine only.
+If you need a config, show me a proposal first.
+Don't change settings, install anything or contact other hosts.
+```
+
+Compare the result with the plugin list above, or inspect the proposed configuration before saving it.
+
+See [Examples](https://railyard.express/what-it-does/) and [Skills](https://railyard.express/skills/) for more detail.
 
 ## Marketplace Manifests
 
-- Codex: `.agents/plugins/marketplace.json`
-- Claude Code: `.claude-plugin/marketplace.json`
+- [Codex catalog](.agents/plugins/marketplace.json) and [versions](.agents/plugins/plugin-versions.json)
+- [Claude Code catalog](.claude-plugin/marketplace.json)
 
-Plugins published to both manifests use the same repository and subdirectory
-path.
+Plugins published to both manifests use the same repository and subdirectory path.
 
 ## License
 
-MIT — see [LICENSE](LICENSE). This repository holds only catalog manifests
-and the repin script; each listed plugin carries its own license, and any
-third-party notices live in that plugin's own repository.
+MIT — see [LICENSE](LICENSE). This repository holds only catalog manifests and the repin script. Each listed plugin carries its own license, and any third-party notices live in that plugin's own repository.

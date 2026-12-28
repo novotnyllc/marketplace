@@ -23,7 +23,7 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "71139b17aa5119893a1310629f91a876bdb86ddd"
+        "sha": "8b9759d522583800be11ee9621f2b3c79a651a8c"
       },
       "policy": {
         "installation": "AVAILABLE",
@@ -51,7 +51,7 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "0d294eff02b8ca1f1b7d215f36dce8ec7b795744"
+        "sha": "d33407dafd7cf218036d79af678179916f402e6e"
       },
       "policy": {
         "installation": "AVAILABLE",
