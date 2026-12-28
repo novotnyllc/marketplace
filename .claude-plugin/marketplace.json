@@ -30,10 +30,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/agent-utilities.git",
         "path": "plugins/agent-utilities",
-        "sha": "71139b17aa5119893a1310629f91a876bdb86ddd"
+        "sha": "8b9759d522583800be11ee9621f2b3c79a651a8c"
       },
-      "description": "Standalone tools and skills for browser automation, CLI and frontend design, native app profiling, 1Password, and skill auditing.",
-      "version": "0.24.3",
+      "description": "Use individual skills for browser automation, CLI and frontend design, profiling, 1Password, skill audits, Fusion CAD, UniFi, chezmoi and OneDrive repair.",
+      "version": "0.24.4",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
@@ -65,10 +65,10 @@
         "source": "git-subdir",
         "url": "https://github.com/novotnyllc/railyard.git",
         "path": "plugins/railyard",
-        "sha": "0d294eff02b8ca1f1b7d215f36dce8ec7b795744"
+        "sha": "d33407dafd7cf218036d79af678179916f402e6e"
       },
-      "description": "Delivery workflows for reviewing changes, following repository merge policy, verifying releases, and coordinating remote work.",
-      "version": "0.49.0",
+      "description": "Give one agent responsibility for review, repairs and delivery checks. Direct an AI product manager across milestones or get model recommendations before starting work.",
+      "version": "0.49.1",
       "author": {
         "name": "Claire Novotny LLC",
         "url": "https://github.com/novotnyllc"
@@ -85,7 +85,7 @@
         "path": "plugins/roundhouse",
         "sha": "8fd2c72c9263de9e09f68568b7b2bca9e5156ad0"
       },
-      "description": "Machine and infrastructure administration for agent fleets: readiness, inventory, parity, packages, dotfiles, auth, SSH transport, privileged installs, and UniFi.",
+      "description": "Check if a machine can run a job, compare installed tools, diagnose SSH access and manage updates across your own computers.",
       "version": "0.9.70",
       "author": {
         "name": "Claire Novotny LLC",

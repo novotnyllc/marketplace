@@ -43,7 +43,7 @@ selftest` proves it (a refused partial catalog leaves no partial write, and a
 consistent one writes all three), on a throwaway temp catalog, never the pins.
 
 `scripts/repin` is python3 stdlib only — no dependencies, no install step.
-This repo has no CI; `repin check` and `repin selftest` are the gate.
+GitHub Actions (`.github/workflows/catalog-consistency.yml`) runs `scripts/repin check` on pull requests and pushes to `main`. Run both `repin check` and `repin selftest` locally.
 
 ## Merging
 
