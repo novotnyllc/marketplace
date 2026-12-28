@@ -14,7 +14,7 @@ Choose a plugin for Codex or Claude Code. If your agent already handles the task
 | [`dotnet-artisan`](https://github.com/novotnyllc/dotnet-artisan) | Work with C#, ASP.NET, MAUI, Blazor and cloud-native .NET apps. |
 | [`tart-xcode-runner`](https://github.com/novotnyllc/tart-xcode-runner) | Run isolated Xcode builds and XCUITests in reusable Tart macOS VMs. |
 
-Each plugin installs independently. Start with Railyard on one machine. Add Roundhouse if you need machine readiness or remote work. You choose whether an agent may edit, publish, or run work on another computer.
+Each plugin installs independently. Start with Railyard to coordinate a change or with [Roundhouse alone](https://github.com/novotnyllc/roundhouse/blob/main/docs/guide.md#check-one-machine) to check one computer. You choose whether an agent may edit, publish, or run work on another computer.
 
 Choose your client below. Add the marketplace once, then install only the plugin you want. To try another plugin, replace `railyard` with its name from the table.
 
@@ -48,7 +48,7 @@ or another machine. Read only. Do not edit files or run the checks.
 
 Compare the answer with your workflow files. [Try this on a public checkout](https://railyard.express/start/). A list of checks gives you commands to run, without claiming a pass.
 
-With **Roundhouse** (read the [Roundhouse guide](https://railyard.express/roundhouse/))
+To list plugins in one client, use `codex plugin list --json` or `claude plugin list`. For an inventory across clients, try **[Roundhouse](https://railyard.express/roundhouse/)** on its own.
 
 ```text
 Use Roundhouse to list the agent plugins on this machine only.
